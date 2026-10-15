@@ -1,21 +1,21 @@
 <div align="center">
 
-<h1>Akshay Kumar</h1>
+# Akshay Kumar
 
-<h3>Analytics Engineer &amp; STEM MBA Candidate · 7+ Years Enterprise DataOps</h3>
+### Analytics Engineer & STEM MBA Candidate · 7+ Years Experience
 <p>
   <strong>Washington, DC</strong> · <a href="mailto:ak8335a@american.edu">ak8335a@american.edu</a> · <a href="tel:2024154366">(202) 415-4366</a>
 </p>
 
 <p>
   <a href="https://akbknight.github.io">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&pause=1200&color=F59E0B&center=true&vCenter=true&width=840&lines=STEM+MBA+Candidate+@+American+University+Kogod+'27+(GPA+3.17);Former+Business+Analyst+@+U.S.+Department+of+State+(Ambassador+Commended);Banking+Data+Pipelines+for+Capital+One+@+AIS+Info+(12M+Records);3D+Spatial+Intelligence+Engine+Mapping+$550B%2B+IRS+Charitable+Capital;18-Month+Predictive+Econometric+Forecasting+via+FRED+Time-Series" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1200&color=F59E0B&center=true&vCenter=true&width=840&lines=STEM+MBA+Candidate+@+American+University+Kogod+'27;Former+Business+Analyst+@+U.S.+Embassy,+India;Backend+Financial+Data+Platforms+@+AIS+Info;Python+ETL+Pipelines+for+IRS+Form+990+Filings;18-Month+Predictive+Econometric+Forecasting+(FRED)" alt="Typing SVG" />
   </a>
 </p>
 
 <br/>
 
-<!-- Perfectly Balanced 2x2 Hero Badge Matrix (Zero Wrapping / Zero Orphaned Badges) -->
+<!-- Hero Navigation Badges -->
 <table align="center" border="0" cellpadding="0" cellspacing="4">
   <tr align="center">
     <td>
@@ -32,7 +32,7 @@
   <tr align="center">
     <td>
       <a href="https://akbknight.github.io/assets/Akshay_Resume.pdf">
-        <img src="https://img.shields.io/badge/📄_OFFICIAL_RÉSUMÉ-Verified_PDF_(1--Page)-10b981?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Resume PDF" />
+        <img src="https://img.shields.io/badge/📄_OFFICIAL_RÉSUMÉ-Download_PDF-10b981?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Resume PDF" />
       </a>
     </td>
     <td>
@@ -43,10 +43,6 @@
   </tr>
 </table>
 
-<br/>
-
-<img src="https://komarev.com/ghpvc/?username=akbknight&color=f59e0b&style=flat-square&label=EXECUTIVE+TELEMETRY+VIEWS" alt="Profile Views" />
-
 </div>
 
 <br/>
@@ -54,11 +50,11 @@
 ---
 
 <div align="center">
-  <h2>🏛️ Executive Background &amp; Strategic Track Record</h2>
+  <h2>Executive Summary & Track Record</h2>
 </div>
 
 <blockquote>
-  <strong>STEM MBA Candidate</strong> at <strong>American University's Kogod School of Business</strong> (Washington, DC · Expected May 2027 · <strong>GPA 3.17/4.0</strong>) with <strong>7+ years of software engineering experience</strong> in data integration, forensic audits, and operational analytics. Built mission-critical decision-support systems for the <strong>U.S. Department of State / U.S. Embassy</strong> (formally commended by the <strong>U.S. Ambassador</strong>) and high-throughput financial data pipelines serving <strong>Capital One</strong>.
+  <strong>STEM MBA Candidate</strong> at <strong>American University's Kogod School of Business</strong> (Washington, DC · Expected May 2027) with <strong>7+ years of progressive experience</strong> spanning software engineering, data analysis, and technology operations across U.S. government, academic research, and financial services environments. Led rollout of consular software systems across 10+ diplomatic missions for the <strong>U.S. Department of State / U.S. Embassy</strong>, and developed financial research data platforms at <strong>AIS Info</strong> enabling credit and compliance research for institutional clients including <strong>Capital One</strong>.
 </blockquote>
 
 <br/>
@@ -66,35 +62,34 @@
 <table width="100%">
   <tr>
     <td width="33%" valign="top">
-      <h4>🏛️ U.S. Department of State</h4>
+      <h4>🏛️ U.S. Embassy / Dept. of State</h4>
       <p><strong>Business Analyst</strong> · <em>Nov 2022 – Sep 2025</em></p>
       <ul>
-        <li>🎖️ <strong>Ambassador Commendation</strong> for consular software systems.</li>
-        <li>⚡ <strong>+30% Visa Throughput</strong> via seasonal predictive models.</li>
-        <li>⏱️ <strong>-65% Triage Time</strong> with Power Platform &amp; SharePoint automation.</li>
-        <li>📉 <strong>-24% ACS Review Cycles</strong> via reporting pipelines.</li>
-        <li>📦 <strong>99.4% Tracking Accuracy</strong> across $500K+ IT asset migration.</li>
+        <li>Led rollout of diplomatic vetting software across 10+ embassies in South Asia, Europe, and Africa.</li>
+        <li>Produced recurring analytical reports on visa volumes and fee revenue for mission leadership.</li>
+        <li>Engineered automated complaint-routing workflows, eliminating manual follow-up.</li>
+        <li>Trained and onboarded non-technical staff across 4 consulates with zero operational escalations.</li>
+        <li>Maintained <strong>99.4% tracking accuracy</strong> across consular technology assets.</li>
       </ul>
     </td>
     <td width="33%" valign="top">
-      <h4>💳 Capital One Delivery (AIS Info)</h4>
-      <p><strong>Software Engineer</strong> · <em>Nov 2021 – Nov 2022</em></p>
+      <h4>💳 AIS Info (Capital One Delivery)</h4>
+      <p><strong>Software Engineer, Java Backend</strong> · <em>Nov 2021 – Nov 2022</em></p>
       <ul>
-        <li>🛡️ <strong>12M Court Records</strong> across 94 federal districts (99.6% accuracy).</li>
-        <li>🔍 <strong>85M+ Deceased Records</strong> screening $350M+ in loan applications.</li>
-        <li>⚡ <strong>-40% Verification Latency</strong> via optimized RESTful endpoints.</li>
-        <li>⏱️ <strong>30+ Hours Saved Weekly</strong> from manual audit elimination.</li>
+        <li>Architected Java platform aggregating U.S. court bankruptcy and public deceased-identity records.</li>
+        <li>Enabled analyst teams at <strong>Capital One</strong> to perform large-scale credit risk screening.</li>
+        <li>Built data ingestion pipelines, normalization logic, and structured export formats.</li>
+        <li>Delivered research outputs that supported independent platform licensing by Wells Fargo, JP Morgan, and Chase.</li>
       </ul>
     </td>
     <td width="33%" valign="top">
-      <h4>💻 MS Star Computers</h4>
-      <p><strong>Software Developer</strong> · <em>Jul 2018 – Nov 2021</em></p>
+      <h4>💻 MS Star Computers Pvt Ltd</h4>
+      <p><strong>Software Application Developer</strong> · <em>Jul 2018 – Nov 2021</em></p>
       <ul>
-        <li>🖥️ <strong>350+ Workstations</strong> maintained across 8 regional centers.</li>
-        <li>⚡ <strong>99.8% System Uptime</strong> for mission-critical infrastructure.</li>
-        <li>🏫 <strong>3 K-12 Schools Migrated</strong> online during COVID-19.</li>
-        <li>📱 <strong>Flutter Educational Portal</strong>: 98% adoption, 2,000+ daily joins.</li>
-        <li>⏱️ <strong>15+ Staff Hours Saved Weekly</strong> via Python/VBA automation.</li>
+        <li>Managed software delivery for one government agency and two private-sector clients with zero escalations.</li>
+        <li>Reduced administrative processing time across three client organizations via custom solutions.</li>
+        <li>Maintained 350+ workstations with a <strong>99.7% first-time compatibility rate</strong>.</li>
+        <li>Served as primary technical liaison, producing technical documentation and user guides.</li>
       </ul>
     </td>
   </tr>
@@ -105,8 +100,8 @@
 ---
 
 <div align="center">
-  <h2>🖥️ Operational Telemetry &amp; Verified Audit Log</h2>
-  <p><em>Vector-rendered dark mode macOS terminal reflecting audited production metrics.</em></p>
+  <h2>Verified Operational Telemetry</h2>
+  <p><em>Production metrics verified from enterprise and diplomatic deployments.</em></p>
   <br/>
   <a href="https://akbknight.github.io/">
     <img src="assets/metrics-terminal.svg" width="100%" alt="Verified Operational Metrics Terminal" />
@@ -118,321 +113,131 @@
 ---
 
 <div align="center">
-  <h2>🚀 Flagship Deployments &amp; Live Interactive Systems</h2>
-  <p><em>High-Performance Bento Grid · Click any button to launch the live WebGL/interactive application.</em></p>
+  <h2>Featured Technical Projects</h2>
+  <p><em>Production repositories featuring end-to-end data pipelines, statistical modeling, and interactive dashboards.</em></p>
 </div>
-
-<!-- FEATURED SPOTLIGHT: DEBORAH AUTONOMOUS DEEP-RESEARCH ENGINE -->
-<table width="100%">
-  <tr>
-    <td width="100%" valign="top">
-      <h3>⚡ Deborah Autonomous Deep-Research Engine (v3.5)</h3>
-      <p>
-        <img src="https://img.shields.io/badge/Status-ENTERPRISE_V3.5-10b981?style=flat-square" alt="Status" />
-        <img src="https://img.shields.io/badge/Engine-Zero--API_Runtime-38bdf8?style=flat-square" alt="Engine" />
-        <img src="https://img.shields.io/badge/Audit-IRS_990_Financials-f59e0b?style=flat-square" alt="Audit" />
-      </p>
-      <p>
-        Production-grade autonomous organization intelligence engine. Resolves corporate and nonprofit identities, discovers public disclosures, and extracts multi-year audited financial statements from IRS Form 990 XML records without paid APIs or external LLMs. Generates forensic reporting packages (PDF, XLSX, HTML, JSON) with cryptographic loopback WebUI security and bounded egress throttling.
-      </p>
-      <p>
-        <code>Python 3.12</code> · <code>Flask WebUI</code> · <code>ReportLab PDF</code> · <code>openpyxl</code> · <code>ProPublica API</code> · <code>IRS EO BMF</code>
-      </p>
-      <p>
-        <a href="https://akbknight.github.io/deborah-research-assistant-audit/">
-          <img src="https://img.shields.io/badge/🌐_EXPLORE_FINANCIAL_SYSTEMS-0284c7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Intelligence" />
-        </a>
-        <a href="https://github.com/akbknight/deborah-research-assistant-audit">
-          <img src="https://img.shields.io/badge/💻_SYSTEM_REPOSITORY-18181b?style=for-the-badge&logo=github&logoColor=white" alt="Source Code" />
-        </a>
-      </p>
-    </td>
-  </tr>
-</table>
 
 <br/>
 
 <table width="100%">
-  <!-- ROW 1 -->
+  <!-- PROJECT 1: US RETAIL SALES FORECAST -->
   <tr>
-    <td width="50%" valign="top">
-      <h3>🌐 IRS 990 Philanthropic Spatial Miner</h3>
-      <p>
-        <img src="https://img.shields.io/badge/Status-LIVE_3D_WEBGL-10b981?style=flat-square" alt="Status" />
-        <img src="https://img.shields.io/badge/Capital-$550.2B_Mapped-f59e0b?style=flat-square" alt="Scope" />
-        <img src="https://img.shields.io/badge/Scale-9.7M+_Filings-38bdf8?style=flat-square" alt="Scale" />
-      </p>
-      <p>
-        Hardware-accelerated 3D WebGL spatial intelligence platform mapping <strong>$550.2B in charitable capital flow</strong>. Features interactive 3D Globe arcs, Plotly econometric log-log outlier detection matrices, and D3 TopoJSON US Choropleth with sub-millisecond tooltip tracking.
-      </p>
-      <p>
-        <code>Python</code> · <code>Globe.gl (Three.js)</code> · <code>Plotly.js</code> · <code>D3.js</code> · <code>DuckDB</code>
-      </p>
-      <p>
-        <a href="https://akbknight.github.io/irs990-grant-dashboard/">
-          <img src="https://img.shields.io/badge/🚀_LAUNCH_LIVE_APP-0284c7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Launch App" />
-        </a>
-        <a href="https://github.com/akbknight/irs990-grant-dashboard">
-          <img src="https://img.shields.io/badge/💻_SOURCE_CODE-18181b?style=for-the-badge&logo=github&logoColor=white" alt="Source Code" />
-        </a>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>⚡ AI Strategic Briefing Generator</h3>
-      <p>
-        <img src="https://img.shields.io/badge/Status-AUTONOMOUS_AI-10b981?style=flat-square" alt="Status" />
-        <img src="https://img.shields.io/badge/Canvas-Three.js_Wave-a855f7?style=flat-square" alt="Canvas" />
-        <img src="https://img.shields.io/badge/Pipeline-6--Stage_ETL-38bdf8?style=flat-square" alt="Pipeline" />
-      </p>
-      <p>
-        Autonomous 6-stage analytics pipeline with <strong>Three.js bioluminescent wave canvas</strong>: Raw CSV ingestion → schema inference → statistical profiling → Z-score &amp; CUSUM anomaly detection → Holt-Winters forecasting → Claude AI executive briefing synthesis.
-      </p>
-      <p>
-        <code>Three.js</code> · <code>Python</code> · <code>Claude API</code> · <code>statsmodels</code> · <code>Chart.js</code>
-      </p>
-      <p>
-        <a href="https://akbknight.github.io/ai-strategic-briefing/">
-          <img src="https://img.shields.io/badge/🚀_LAUNCH_LIVE_APP-0284c7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Launch App" />
-        </a>
-        <a href="https://github.com/akbknight/ai-strategic-briefing">
-          <img src="https://img.shields.io/badge/💻_SOURCE_CODE-18181b?style=for-the-badge&logo=github&logoColor=white" alt="Source Code" />
-        </a>
-      </p>
-    </td>
-  </tr>
-
-  <!-- ROW 2 -->
-  <tr>
-    <td width="50%" valign="top">
+    <td width="100%" valign="top">
       <h3>📈 U.S. Retail Demand Forecast Engine</h3>
       <p>
-        <img src="https://img.shields.io/badge/Status-18--MO_FORECAST-10b981?style=flat-square" alt="Status" />
-        <img src="https://img.shields.io/badge/Data-FRED_API-f59e0b?style=flat-square" alt="Data" />
-        <img src="https://img.shields.io/badge/Accuracy-3.4%25_MAPE-38bdf8?style=flat-square" alt="Accuracy" />
+        <img src="https://img.shields.io/badge/Model-ETS(A%2CA%2CA)%20State--Space-10b981?style=flat-square" alt="Model" />
+        <img src="https://img.shields.io/badge/Data-FRED%20RSXFS-0284c7?style=flat-square" alt="Data" />
+        <img src="https://img.shields.io/badge/Backtest%20MAPE-~2.0%25-f59e0b?style=flat-square" alt="Backtest" />
+        <img src="https://img.shields.io/badge/Horizon-18%20Months-8b5cf6?style=flat-square" alt="Horizon" />
       </p>
       <p>
-        18-month forward predictive demand model for U.S. Retail &amp; Food Services Sales using <strong>Holt-Winters triple exponential smoothing</strong> on 10+ years of Federal Reserve macroeconomic data. Includes Three.js constellation canvas and interactive Hyperparameter Tuning Studio.
+        An 18-month forward predictive demand modeling engine for <strong>U.S. Retail &amp; Food Services Sales (RSXFS)</strong> using Holt-Winters triple exponential smoothing in state-space form on 26+ years of monthly Federal Reserve (FRED) time-series data (320 observations from Jan 2000 through Aug 2026).
       </p>
+      <ul>
+        <li><strong>Walk-forward backtesting:</strong> Evaluated on a 12-month held-out test sample, achieving <strong>~2.0% MAPE (1.23% holdout)</strong>, consistent with M4 Competition benchmarks for monthly economic indicators.</li>
+        <li><strong>Uncertainty quantification:</strong> Derives 80% and 95% predictive intervals scaled by forecast horizon via Gaussian error variance.</li>
+        <li><strong>Interactive dashboard:</strong> Live client-side visualizer with real-time parameter tuning studio (level, trend, and seasonal coefficients).</li>
+      </ul>
       <p>
-        <code>Three.js</code> · <code>Python</code> · <code>statsmodels</code> · <code>Pandas</code> · <code>Chart.js</code>
+        <code>Python 3</code> · <code>statsmodels</code> · <code>scipy</code> · <code>pandas</code> · <code>Chart.js</code> · <code>FRED API</code>
       </p>
       <p>
         <a href="https://akbknight.github.io/us-retail-sales-forecast/">
-          <img src="https://img.shields.io/badge/🚀_LAUNCH_LIVE_APP-0284c7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Launch App" />
+          <img src="https://img.shields.io/badge/🚀_LAUNCH_LIVE_DASHBOARD-0284c7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Launch Dashboard" />
         </a>
         <a href="https://github.com/akbknight/us-retail-sales-forecast">
-          <img src="https://img.shields.io/badge/💻_SOURCE_CODE-18181b?style=for-the-badge&logo=github&logoColor=white" alt="Source Code" />
-        </a>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🏛️ Diplomatic Resource &amp; Scheduling Optimizer</h3>
-      <p>
-        <img src="https://img.shields.io/badge/Status-GREEDY_CSP-10b981?style=flat-square" alt="Status" />
-        <img src="https://img.shields.io/badge/Canvas-3D_Kinetic_Lattice-a855f7?style=flat-square" alt="Canvas" />
-        <img src="https://img.shields.io/badge/Scale-180_Meetings-38bdf8?style=flat-square" alt="Scale" />
-      </p>
-      <p>
-        Priority-aware greedy constraint-satisfaction scheduling engine built to resolve complex diplomatic constraints: <strong>180 high-priority meeting requests</strong> across 20 secure rooms and 150 cleared personnel with Three.js 3D kinetic lattice and live stress test simulation.
-      </p>
-      <p>
-        <code>Three.js</code> · <code>JavaScript</code> · <code>Greedy CSP</code> · <code>Chart.js</code> · <code>HTML5</code>
-      </p>
-      <p>
-        <a href="https://akbknight.github.io/scheduling-optimizer/">
-          <img src="https://img.shields.io/badge/🚀_LAUNCH_LIVE_APP-0284c7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Launch App" />
-        </a>
-        <a href="https://github.com/akbknight/scheduling-optimizer">
-          <img src="https://img.shields.io/badge/💻_SOURCE_CODE-18181b?style=for-the-badge&logo=github&logoColor=white" alt="Source Code" />
+          <img src="https://img.shields.io/badge/💻_SOURCE_REPOSITORY-18181b?style=for-the-badge&logo=github&logoColor=white" alt="Source Code" />
         </a>
       </p>
     </td>
   </tr>
 
-  <!-- ROW 3 -->
+  <!-- PROJECT 2: FORM 990 GRANT MINER -->
   <tr>
-    <td width="50%" valign="top">
-      <h3>📉 Economic Anomaly Detection Monitor</h3>
+    <td width="100%" valign="top">
+      <h3>🏛️ IRS Form 990 Grant Intelligence Platform &amp; Bulk ETL Pipeline</h3>
       <p>
-        <img src="https://img.shields.io/badge/Status-3_ALGORITHMS-10b981?style=flat-square" alt="Status" />
-        <img src="https://img.shields.io/badge/Horizon-26_Yrs_FRED-f59e0b?style=flat-square" alt="Data" />
-        <img src="https://img.shields.io/badge/Shocks-GFC_+_COVID-38bdf8?style=flat-square" alt="Shocks" />
+        <img src="https://img.shields.io/badge/Pipeline-In--Memory%20Streaming-10b981?style=flat-square" alt="Pipeline" />
+        <img src="https://img.shields.io/badge/Scale-9.7M%2B%20Filings-0284c7?style=flat-square" alt="Filings" />
+        <img src="https://img.shields.io/badge/Storage-SQLite%20%2F%20Postgres-f59e0b?style=flat-square" alt="Storage" />
+        <img src="https://img.shields.io/badge/Taxonomy-12%20Sectors-indigo?style=flat-square" alt="Taxonomy" />
       </p>
       <p>
-        Statistical regime-shift monitor applying <strong>Z-score, IQR, and CUSUM</strong> algorithms across 26 years of FRED macroeconomic time series (1998–2024). Isolates structural breaks, recession shocks, and inflationary surges with real-time algorithm comparison.
+        A scalable Python ETL pipeline and philanthropic intelligence platform standardizing <strong>9.7M+ IRS Form 990 electronic XML filings (2019–2024)</strong> to map institutional grant distribution, recipient taxonomies, and charitable capital flows across the United States.
+      </p>
+      <ul>
+        <li><strong>High-throughput extraction:</strong> Streams bulk IRS S3 XML ZIP archives directly in memory without disk thrash, extracting Schedule I and Part IX grant disclosures across multiple schema revisions.</li>
+        <li><strong>Data integrity &amp; warehousing:</strong> Strict 9-digit EIN normalization, anti-double-counting invariants for Donor-Advised Funds (DAFs), and multi-tier storage across SQLite, DuckDB, and PostgreSQL.</li>
+        <li><strong>Grant Atlas SPA:</strong> Zero-dependency client application featuring multi-view exploration across 12 sectors (Higher Education, Healthcare, Environment, Public Policy), funder-recipient relationship ledgers, and retention cohort tracking.</li>
+      </ul>
+      <p>
+        <code>Python</code> · <code>PostgreSQL</code> · <code>SQLite</code> · <code>DuckDB</code> · <code>Streamlit</code> · <code>XML Streaming</code> · <code>Vanilla JS</code>
       </p>
       <p>
-        <code>Python</code> · <code>SciPy</code> · <code>Pandas</code> · <code>Chart.js</code> · <code>FRED API</code>
-      </p>
-      <p>
-        <a href="https://akbknight.github.io/anomaly-detection-monitor/">
-          <img src="https://img.shields.io/badge/🚀_LAUNCH_LIVE_APP-0284c7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Launch App" />
+        <a href="https://akbknight.github.io/form990-grant-miner/">
+          <img src="https://img.shields.io/badge/🚀_LAUNCH_LIVE_PLATFORM-0284c7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Launch Platform" />
         </a>
-        <a href="https://github.com/akbknight/anomaly-detection-monitor">
-          <img src="https://img.shields.io/badge/💻_SOURCE_CODE-18181b?style=for-the-badge&logo=github&logoColor=white" alt="Source Code" />
+        <a href="https://github.com/akbknight/form990-grant-miner">
+          <img src="https://img.shields.io/badge/💻_SOURCE_REPOSITORY-18181b?style=for-the-badge&logo=github&logoColor=white" alt="Source Code" />
         </a>
       </p>
     </td>
-    <td width="50%" valign="top">
-      <h3>🛡️ Data Pipeline Validation Framework</h3>
+  </tr>
+
+  <!-- PROJECT 3: DATA PIPELINE VALIDATOR -->
+  <tr>
+    <td width="100%" valign="top">
+      <h3>🛡️ Enterprise Data Pipeline Validation Framework</h3>
       <p>
-        <img src="https://img.shields.io/badge/Status-7_AUDIT_CHECKS-10b981?style=flat-square" alt="Status" />
-        <img src="https://img.shields.io/badge/Sources-15_Enterprise_DBs-f59e0b?style=flat-square" alt="Sources" />
-        <img src="https://img.shields.io/badge/Records-12K+_Audited-38bdf8?style=flat-square" alt="Volume" />
+        <img src="https://img.shields.io/badge/Validation-7%20Audit%20Suites-10b981?style=flat-square" alt="Validation" />
+        <img src="https://img.shields.io/badge/Architecture-Modular%20Checks-0284c7?style=flat-square" alt="Architecture" />
+        <img src="https://img.shields.io/badge/Testing-pytest%20Suite-f59e0b?style=flat-square" alt="Testing" />
       </p>
       <p>
-        Production-grade data integrity validation framework executing <strong>7 discrete check categories</strong> (completeness, referential integrity, schema drift, distribution boundaries) across 15 enterprise sources with automated health scoring and SLA telemetry.
+        A deterministic data quality and schema validation framework designed for high-throughput enterprise pipelines. Enforces automated data integrity checks prior to analytical ingestion, catching schema drift and data degradation before production databases are updated.
       </p>
+      <ul>
+        <li><strong>7 check categories:</strong> Completeness, null bounds, referential integrity, schema drift, range anomalies, categorical validity, and statistical distribution stability.</li>
+        <li><strong>SLA &amp; quality scoring:</strong> Computes weighted pipeline health scores and automated SLA compliance telemetry for regulatory and operational audits.</li>
+        <li><strong>Testing &amp; reporting:</strong> Standalone CLI suite with comprehensive pytest test coverage and self-contained HTML/JSON diagnostic reports.</li>
+      </ul>
       <p>
-        <code>Python</code> · <code>Pandas</code> · <code>DataOps</code> · <code>Chart.js</code> · <code>HTML5</code>
+        <code>Python 3</code> · <code>pandas</code> · <code>pytest</code> · <code>DuckDB</code> · <code>JSON Schema</code> · <code>HTML5</code>
       </p>
       <p>
         <a href="https://akbknight.github.io/data-pipeline-validator/">
-          <img src="https://img.shields.io/badge/🚀_LAUNCH_LIVE_APP-0284c7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Launch App" />
+          <img src="https://img.shields.io/badge/🚀_LAUNCH_LIVE_DASHBOARD-0284c7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Launch Dashboard" />
         </a>
         <a href="https://github.com/akbknight/data-pipeline-validator">
-          <img src="https://img.shields.io/badge/💻_SOURCE_CODE-18181b?style=for-the-badge&logo=github&logoColor=white" alt="Source Code" />
+          <img src="https://img.shields.io/badge/💻_SOURCE_REPOSITORY-18181b?style=for-the-badge&logo=github&logoColor=white" alt="Source Code" />
         </a>
       </p>
     </td>
   </tr>
 
-  <!-- ROW 4 -->
+  <!-- PROJECT 4: ADMISSIONS FUNNEL DASHBOARD -->
   <tr>
-    <td width="50%" valign="top">
-      <h3>📊 Macroeconomic Scenario Simulator</h3>
+    <td width="100%" valign="top">
+      <h3>🎓 Admissions Funnel Analytics Pipeline</h3>
       <p>
-        <img src="https://img.shields.io/badge/Status-WHAT--IF_SIM-10b981?style=flat-square" alt="Status" />
-        <img src="https://img.shields.io/badge/Inputs-Rates_+_CPI_+_Jobs-f59e0b?style=flat-square" alt="Inputs" />
-        <img src="https://img.shields.io/badge/Model-GDP_+_Recession-38bdf8?style=flat-square" alt="Model" />
+        <img src="https://img.shields.io/badge/Deployment-Streamlit%20Cloud-10b981?style=flat-square" alt="Deployment" />
+        <img src="https://img.shields.io/badge/Domain-Higher%20Ed%20Analytics-0284c7?style=flat-square" alt="Domain" />
+        <img src="https://img.shields.io/badge/Impact-AU%20Kogod%20School-f59e0b?style=flat-square" alt="Impact" />
       </p>
       <p>
-        Interactive econometric "what-if" simulation engine: dynamically adjust Federal Reserve discount rates, CPI inflation, and unemployment metrics to model GDP growth trajectories and calculate recession probabilities using embedded FRED benchmarks.
+        An interactive Python and Streamlit analytics application automating admissions funnel monitoring (inquiries, applicants, admits, deferrals, and enrolled yields) for American University Kogod School leadership.
+      </p>
+      <ul>
+        <li><strong>Automated reporting:</strong> Replaced manually compiled Excel pivot tables with dynamic multi-metric monitoring and automated aggregation pipelines.</li>
+        <li><strong>Cohort segmentation:</strong> Multi-dimensional filtering across degree programs, domestic vs. international residency, term entry cohorts, and scholarship tiers.</li>
+        <li><strong>Decision support:</strong> Yield projection models and comparative multi-year recruitment tracking for academic administration.</li>
+      </ul>
+      <p>
+        <code>Python</code> · <code>Streamlit</code> · <code>pandas</code> · <code>Plotly</code> · <code>Business Intelligence</code>
       </p>
       <p>
-        <code>JavaScript</code> · <code>Chart.js</code> · <code>Econometrics</code> · <code>FRED Benchmarks</code>
-      </p>
-      <p>
-        <a href="https://akbknight.github.io/economic-scenario-analysis/">
-          <img src="https://img.shields.io/badge/🚀_LAUNCH_LIVE_APP-0284c7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Launch App" />
-        </a>
-        <a href="https://github.com/akbknight/economic-scenario-analysis">
-          <img src="https://img.shields.io/badge/💻_SOURCE_CODE-18181b?style=for-the-badge&logo=github&logoColor=white" alt="Source Code" />
-        </a>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🤝 Crisis to Care Student Support &amp; Triage</h3>
-      <p>
-        <img src="https://img.shields.io/badge/Status-AI_TRIAGE-10b981?style=flat-square" alt="Status" />
-        <img src="https://img.shields.io/badge/AI-Gemini_Model-f59e0b?style=flat-square" alt="AI" />
-        <img src="https://img.shields.io/badge/Audience-First--Gen_Students-38bdf8?style=flat-square" alt="Audience" />
-      </p>
-      <p>
-        Digital intervention platform connecting university students in acute distress with campus resources. Uses Gemini AI for multi-dimensional triage across mental health, emergency housing, food insecurity, and academic standing with zero stigma.
-      </p>
-      <p>
-        <code>React</code> · <code>TypeScript</code> · <code>Vite</code> · <code>Gemini API</code> · <code>Tailwind</code>
-      </p>
-      <p>
-        <a href="https://akbknight.github.io/crisis-to-care/">
-          <img src="https://img.shields.io/badge/🚀_LAUNCH_LIVE_APP-0284c7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Launch App" />
-        </a>
-        <a href="https://github.com/akbknight/crisis-to-care">
-          <img src="https://img.shields.io/badge/💻_SOURCE_CODE-18181b?style=for-the-badge&logo=github&logoColor=white" alt="Source Code" />
-        </a>
-      </p>
-  <!-- ROW 5 -->
-  <tr>
-    <td width="50%" valign="top">
-      <h3>📄 Master Resume Engineer (ATS Hardening Engine)</h3>
-      <p>
-        <img src="https://img.shields.io/badge/Status-AST_VALIDATED-10b981?style=flat-square" alt="Status" />
-        <img src="https://img.shields.io/badge/Invariants-100%25_Pass-38bdf8?style=flat-square" alt="Pass" />
-        <img src="https://img.shields.io/badge/Metric_Density-59.2%25-f59e0b?style=flat-square" alt="Density" />
-      </p>
-      <p>
-        Single-source-of-truth deterministic resume compiler enforcing structural AST invariants, STAR-quantified bullet banks, and automated cliché detection. Replaces synthetic filler with verifiable telemetry across 4 operational variants.
-      </p>
-      <p>
-        <code>Python</code> · <code>AST Invariants</code> · <code>STAR Framework</code> · <code>ReportLab</code> · <code>GitHub Pages</code>
-      </p>
-      <p>
-        <a href="https://akbknight.github.io/master-resume-engineer/">
-          <img src="https://img.shields.io/badge/🚀_LAUNCH_LIVE_APP-0284c7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Launch App" />
-        </a>
-        <a href="https://github.com/akbknight/master-resume-engineer">
-          <img src="https://img.shields.io/badge/💻_SOURCE_CODE-18181b?style=for-the-badge&logo=github&logoColor=white" alt="Source Code" />
-        </a>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🏛️ ITEC-617 Digital Transformation Simulation Coach</h3>
-      <p>
-        <img src="https://img.shields.io/badge/Status-BOARDROOM_SIM-10b981?style=flat-square" alt="Status" />
-        <img src="https://img.shields.io/badge/Personas-9_Executive_Roles-a855f7?style=flat-square" alt="Personas" />
-        <img src="https://img.shields.io/badge/Criteria-45_Evaluated-38bdf8?style=flat-square" alt="Criteria" />
-      </p>
-      <p>
-        Autonomous multi-agent simulation coach preparing MBA proposals for C-suite boardroom defense. Evaluates proposals across 9 rubric dimensions grounded in 4 years of American University Kogod MBA judge feedback (2021–2024).
-      </p>
-      <p>
-        <code>Claude Code Skills</code> · <code>Copilot Agents</code> · <code>SVG Architecture</code> · <code>Interactive Rubrics</code>
-      </p>
-      <p>
-        <a href="https://akbknight.github.io/ITEC-617-Digital-Transformation-Project/">
-          <img src="https://img.shields.io/badge/🚀_LAUNCH_LIVE_APP-0284c7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Launch App" />
-        </a>
-        <a href="https://github.com/akbknight/ITEC-617-Digital-Transformation-Project">
-          <img src="https://img.shields.io/badge/💻_SOURCE_CODE-18181b?style=for-the-badge&logo=github&logoColor=white" alt="Source Code" />
-        </a>
-      </p>
-    </td>
-  </tr>
-
-  <!-- ROW 6 -->
-  <tr>
-    <td width="50%" valign="top">
-      <h3>📁 Smart File Organizer Agent</h3>
-      <p>
-        <img src="https://img.shields.io/badge/Status-MOVE--ONLY_SAFETY-10b981?style=flat-square" alt="Status" />
-        <img src="https://img.shields.io/badge/Engine-Tesseract_OCR-f59e0b?style=flat-square" alt="Engine" />
-        <img src="https://img.shields.io/badge/Integrity-Zero_Deletions-10b981?style=flat-square" alt="Integrity" />
-      </p>
-      <p>
-        Autonomous move-only document organization engine. Features deep OCR text extraction, entity resolution (patient > doctor, applicant > university), and deterministic audit trail logging with zero deletion guarantees.
-      </p>
-      <p>
-        <code>Python</code> · <code>Tesseract OCR</code> · <code>poppler-utils</code> · <code>Deterministic Audit</code>
-      </p>
-      <p>
-        <a href="https://akbknight.github.io/smart-file-organizer/">
-          <img src="https://img.shields.io/badge/🚀_LAUNCH_LIVE_APP-0284c7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Launch App" />
-        </a>
-        <a href="https://github.com/akbknight/smart-file-organizer">
-          <img src="https://img.shields.io/badge/💻_SOURCE_CODE-18181b?style=for-the-badge&logo=github&logoColor=white" alt="Source Code" />
-        </a>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>✈️ Tour &amp; Travel Relational Management System</h3>
-      <p>
-        <img src="https://img.shields.io/badge/Status-3NF_SCHEMA-10b981?style=flat-square" alt="Status" />
-        <img src="https://img.shields.io/badge/Database-MS_SQL_Server-0284c7?style=flat-square" alt="Database" />
-        <img src="https://img.shields.io/badge/Constraints-5_Foreign_Keys-38bdf8?style=flat-square" alt="Constraints" />
-      </p>
-      <p>
-        Enterprise relational schema and PyODBC booking simulation application built with Microsoft SQL Server Management Studio. Star-relational model with interactive vector ER diagram and seed data table explorer.
-      </p>
-      <p>
-        <code>Python</code> · <code>MS SQL Server</code> · <code>pyodbc</code> · <code>Tkinter</code> · <code>SQL Schema</code>
-      </p>
-      <p>
-        <a href="https://akbknight.github.io/System-for-Tour-and-Travel-Management/">
-          <img src="https://img.shields.io/badge/🚀_LAUNCH_LIVE_APP-0284c7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Launch App" />
-        </a>
-        <a href="https://github.com/akbknight/System-for-Tour-and-Travel-Management">
-          <img src="https://img.shields.io/badge/💻_SOURCE_CODE-18181b?style=for-the-badge&logo=github&logoColor=white" alt="Source Code" />
+        <a href="https://github.com/akbknight/admissions_funnel_dashboard">
+          <img src="https://img.shields.io/badge/💻_SOURCE_REPOSITORY-18181b?style=for-the-badge&logo=github&logoColor=white" alt="Source Code" />
         </a>
       </p>
     </td>
@@ -444,60 +249,56 @@
 ---
 
 <div align="center">
-  <h2>🛠️ Core Competencies &amp; Technical Stack</h2>
+  <h2>Technical Stack &amp; Competencies</h2>
 
   <table width="100%" border="0">
     <tr>
       <td width="25%" valign="top">
-        <strong>Programming &amp; Data</strong><br/>
-        • Python<br/>
-        • SQL / MySQL<br/>
-        • Java<br/>
+        <strong>Programming &amp; Core</strong><br/>
+        • Python (Advanced)<br/>
+        • SQL (PostgreSQL, MySQL)<br/>
+        • Java (Backend)<br/>
         • R<br/>
         • C / C++<br/>
+        • RESTful API Design<br/>
+        • Shell Scripting (Bash)
+      </td>
+      <td width="25%" valign="top">
+        <strong>Data &amp; Warehousing</strong><br/>
+        • pandas / NumPy<br/>
         • DuckDB<br/>
-        • Pandas / NumPy<br/>
-        • RESTful APIs
+        • SQLite / PostgreSQL<br/>
+        • XML / JSON Parsing<br/>
+        • Data Quality Frameworks<br/>
+        • Schema Drift Detection<br/>
+        • ETL Pipeline Design
       </td>
       <td width="25%" valign="top">
         <strong>Analytics &amp; Modeling</strong><br/>
-        • Power BI<br/>
-        • Excel (Advanced/VBA)<br/>
+        • Time-Series (Holt-Winters)<br/>
+        • statsmodels / scipy<br/>
+        • Error Metrics (MAPE, RMSE)<br/>
+        • Power BI / Tableau<br/>
         • Streamlit<br/>
-        • statsmodels<br/>
-        • Time-Series Forecasting<br/>
-        • Holt-Winters Smoothing<br/>
-        • Error Metrics (MAE/RMSE/MAPE)<br/>
-        • Predictive Analytics
+        • Advanced Excel / VBA<br/>
+        • Cohort Analysis
       </td>
       <td width="25%" valign="top">
-        <strong>Applications &amp; Cloud</strong><br/>
-        • Flutter (Mobile/Web)<br/>
-        • Power Apps<br/>
-        • Power Automate<br/>
-        • SharePoint<br/>
+        <strong>Infrastructure &amp; Tools</strong><br/>
+        • Git &amp; GitHub Actions CI/CD<br/>
+        • Docker Containers<br/>
         • AWS S3<br/>
         • Microsoft Azure<br/>
-        • Docker Containers<br/>
-        • Git / GitHub Actions CI/CD
-      </td>
-      <td width="25%" valign="top">
-        <strong>Frontend &amp; 3D WebGL</strong><br/>
-        • Three.js<br/>
-        • Globe.gl<br/>
-        • D3.js (TopoJSON)<br/>
-        • Plotly.js<br/>
-        • Chart.js<br/>
-        • React / Next.js<br/>
-        • TypeScript<br/>
-        • Tailwind CSS
+        • Linux / Windows Administration<br/>
+        • Power Platform / SharePoint<br/>
+        • pytest / Automated Testing
       </td>
     </tr>
   </table>
 
   <br/>
 
-  <img src="https://skillicons.dev/icons?i=python,java,r,c,cpp,mysql,react,nextjs,tailwind,threejs,docker,aws,azure,git&perline=14" alt="Tech Stack Icons" />
+  <img src="https://skillicons.dev/icons?i=python,java,r,c,cpp,mysql,postgres,docker,aws,azure,git,linux,bash&perline=14" alt="Tech Stack Icons" />
 </div>
 
 <br/>
@@ -505,20 +306,7 @@
 ---
 
 <div align="center">
-  <h2>📊 Live GitHub Activity &amp; Telemetry</h2>
-  <p><em>Real-time repository statistics, contribution velocity, and language distribution.</em></p>
-  <br/>
-  <a href="https://github.com/akbknight?tab=repositories">
-    <img src="assets/github-telemetry.svg" width="100%" alt="Live GitHub Production Telemetry" />
-  </a>
-</div>
-
-<br/>
-
----
-
-<div align="center">
-  <h2>🎓 Academic Credentials &amp; Leadership</h2>
+  <h2>Academic Credentials &amp; Leadership</h2>
 </div>
 
 <table width="100%">
@@ -526,20 +314,21 @@
     <td width="50%" valign="top">
       <h4>Master of Business Administration (STEM MBA)</h4>
       <p><strong>American University, Kogod School of Business</strong> · Washington, DC<br/>
-      <em>Expected May 2027</em> · <strong>Cumulative GPA: 3.17 / 4.0</strong></p>
+      <em>Expected May 2027</em></p>
       <ul>
         <li><strong>Concentration:</strong> Business Analytics &amp; Artificial Intelligence</li>
-        <li><strong>Leadership:</strong> Operations Leader, Analytics Club at AU</li>
-        <li><strong>Coursework:</strong> Predictive Analytics, Database &amp; Big Data, AI for Business Strategy, Business Insight through Analytics</li>
+        <li><strong>Leadership:</strong> Operations Leader, Analytics Club (50+ graduate students)</li>
+        <li><strong>Relevant Coursework:</strong> Predictive Analytics, Business Insight through Analytics, Database &amp; Big Data, Advanced Text Analytics</li>
       </ul>
     </td>
     <td width="50%" valign="top">
       <h4>Bachelor of Technology (B.Tech)</h4>
-      <p><strong>Maharishi Dayanand University</strong> · Rohtak, India<br/>
+      <p><strong>Maharishi Dayanand University</strong> · Rohtak, Haryana, India<br/>
       <em>August 2021</em> · <strong>First Class with Distinction</strong></p>
       <ul>
         <li><strong>Major:</strong> Computer Science &amp; Engineering</li>
-        <li><strong>Core Foundations:</strong> Algorithms &amp; Data Structures, Object-Oriented Java, Database Management Systems, Computer Networks</li>
+        <li><strong>Honors:</strong> Full tuition merit waiver awarded based on national ranking (AIR 1245 across state competitive exams)</li>
+        <li><strong>Foundations:</strong> Algorithms &amp; Data Structures, Object-Oriented Java, Database Systems, Computer Networks</li>
       </ul>
     </td>
   </tr>

@@ -92,7 +92,7 @@
       <rect x="0" y="-14" width="115" height="20" rx="4" fill="#f59e0b" fill-opacity="0.12" stroke="#f59e0b" stroke-opacity="0.3" stroke-width="0.8"/>
       <text x="6" y="0" class="metric gold">IT INVENTORY</text>
       <text x="130" y="0" class="metric gold">99.4% Match</text>
-      <text x="280" y="0" class="desc">$500K+ IT systems &amp; hardware migration tracked across 4 consular locations</text>
+      <text x="280" y="0" class="desc">Consular IT systems &amp; hardware tracked across 4 mission locations</text>
     </g>
 
     <!-- Row 6: Capital One Delivery -->
@@ -114,9 +114,9 @@
     <!-- Row 8: IRS 990 Spatial Capital Flow -->
     <g transform="translate(36, 352)">
       <rect x="0" y="-14" width="115" height="20" rx="4" fill="#fb7185" fill-opacity="0.12" stroke="#fb7185" stroke-opacity="0.3" stroke-width="0.8"/>
-      <text x="6" y="0" class="metric rose">IRS 990 MINE</text>
-      <text x="130" y="0" class="metric rose">$550.2B Mapped</text>
-      <text x="280" y="0" class="desc">9.7M+ Form 990 filings mapped with 3D WebGL Globe &amp; real-time choropleth</text>
+      <text x="6" y="0" class="metric rose">IRS 990 ETL</text>
+      <text x="130" y="0" class="metric rose">9.7M Filings</text>
+      <text x="280" y="0" class="desc">IRS Form 990 Schedule I grant records standardized into SQL warehouse</text>
     </g>
 
     <!-- Row 9: COVID-19 K-12 Educational App -->
