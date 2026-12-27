@@ -26,11 +26,11 @@ I drew that map from 307,105 public labor filings. Taller towers mean more filin
 
 ## Lately
 
+- December 27: [Rebuilt the meeting scheduler](https://akbknight.github.io/scheduling-optimizer/). Change the rooms, the order or the clearance rule and the day redraws. It also says why each meeting didn't fit.
+- December 27: [A report that tests its own forecast](https://akbknight.github.io/ai-strategic-briefing/). It turns a CSV into one page. On U.S. retail sales its forecast was off by 1.58%, against 2.16% for the best simple guess.
 - December 26: [Put the filings on a map](https://github.com/akbknight/akbknight.github.io). 307,105 labor filings on 1,483 tiles, so you can see where a job title is hired and what it pays there.
 - December 26: [Find the 15 schools most like yours](https://github.com/akbknight/college-peer-report). Type a university's name and get its closest peers, with where it leads and where it trails. The data is the College Scorecard.
 - December 26: [Built self-attention from scratch](https://github.com/akbknight/winter-ai-30/tree/main/day04-self-attention). It sorted job titles right 81.1% of the time. Averaging the words got 81.0%.
-- December 24: [Built a small neural net in numpy](https://github.com/akbknight/winter-ai-30/tree/main/day03-numpy-net). 81.8% right, against 81.2% for the simple model. Adding the employer's name helped more, by 1.9 points.
-- December 23: [Checked whether more data would help](https://github.com/akbknight/winter-ai-30/tree/main/day02-learning-curves). Going from 100,000 filings to 153,949 took the model from 81.8% to 82.1%. The employer's name took it to 83.8%.
 
 ## Work
 
