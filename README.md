@@ -1,24 +1,40 @@
-# Akshay Kumar
+<a href="https://akbknight.github.io">
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="assets/map-night.png">
+<img src="assets/map-day.png" alt="Akshay Kumar, over a map of the United States with a tower wherever employers file for the most jobs">
+</picture>
+</a>
 
 I'm a business analyst and software engineer in Washington, DC. I finish a STEM MBA at American University in May 2027 and can start full-time work on May 10, 2027, anywhere in the U.S.
 
 [Website](https://akbknight.github.io) | [Resume](https://akbknight.github.io/assets/Akshay_Resume.pdf) | [LinkedIn](https://www.linkedin.com/in/akshaykumardl/) | [ak8335a@american.edu](mailto:ak8335a@american.edu)
 
+I drew that map from 307,105 public labor filings. Taller towers mean more filings, and the color is the pay. [See it move, or look up a job title](https://akbknight.github.io).
+
 ## Projects
 
-**[What does a job title pay?](https://akbknight.github.io/#pay)** Look up what employers offered for 1,130 job titles, from 307,898 public labor filings. SQL and plain JavaScript. ([code](https://github.com/akbknight/akbknight.github.io))
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/akbknight/winter-ai-30"><img src="assets/titles.png" alt="Bars: my model sorts 81.2% of job titles correctly, looking up the exact title 76.5%, always guessing the most common 42.2%"></a><br><b><a href="https://github.com/akbknight/winter-ai-30">winter-ai-30</a></b><br>One small machine learning project a day since December 22, 2026. Each model has to beat something simple. In the first week, a hidden layer and self-attention barely did.</td>
+<td width="50%" valign="top"><a href="https://github.com/akbknight/college-peer-report"><img src="assets/peers.png" alt="Rows of dots comparing the University of Chicago with 15 similar universities"></a><br><b><a href="https://github.com/akbknight/college-peer-report">college-peer-report</a></b><br>Type a university's name and get the 15 schools most like it, with where it leads and where it trails. Python, SQL and College Scorecard data.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/akbknight/us-retail-sales-forecast"><img src="assets/forecast.png" alt="Line of monthly U.S. retail sales from 2000 to 2026 with a forecast to 2028"></a><br><b><a href="https://github.com/akbknight/us-retail-sales-forecast">us-retail-sales-forecast</a></b><br>Over four separate years my seasonal model was off by 1.52% on average. Last month plus the usual change was off by 1.54%.</td>
+<td width="50%" valign="top"><a href="https://github.com/akbknight/irs990-grant-dashboard"><img src="assets/grants.png" alt="Bars: a foundation's own median grant misses by $72,462 on average, my best model by $72,635, my worst by $102,106"></a><br><b><a href="https://github.com/akbknight/irs990-grant-dashboard">irs990-grant-dashboard</a></b><br>I tried seven models on 93,638 foundation grants. A foundation's own median came closer than all of them.</td>
+</tr>
+</table>
 
-**[winter-ai-30](https://github.com/akbknight/winter-ai-30)** One small machine learning project a day, starting December 22, 2026. Each model has to beat something simple. In the first week, a hidden layer and self-attention barely did.
+## Lately
 
-**[College peer report](https://github.com/akbknight/college-peer-report)** Type a university's name and get the 15 schools most like it, with where it leads and where it trails. Python, SQL and College Scorecard data.
-
-**[U.S. retail sales forecast](https://github.com/akbknight/us-retail-sales-forecast)** A year ahead, from Federal Reserve data. Over four years my seasonal model was off by 1.52% on average. Last month plus the usual change was off by 1.54%.
-
-**[IRS 990 grants](https://github.com/akbknight/irs990-grant-dashboard)** I tried seven models on 93,638 foundation grants. A foundation's own median came closer than all of them.
+- December 26: [Put the filings on a map](https://github.com/akbknight/akbknight.github.io). 307,105 labor filings on 1,483 tiles, so you can see where a job title is hired and what it pays there.
+- December 26: [Find the 15 schools most like yours](https://github.com/akbknight/college-peer-report). Type a university's name and get its closest peers, with where it leads and where it trails. The data is the College Scorecard.
+- December 26: [Built self-attention from scratch](https://github.com/akbknight/winter-ai-30/tree/main/day04-self-attention). It sorted job titles right 81.1% of the time. Averaging the words got 81.0%.
+- December 24: [Built a small neural net in numpy](https://github.com/akbknight/winter-ai-30/tree/main/day03-numpy-net). 81.8% right, against 81.2% for the simple model. Adding the employer's name helped more, by 1.9 points.
+- December 23: [Checked whether more data would help](https://github.com/akbknight/winter-ai-30/tree/main/day02-learning-curves). Going from 100,000 filings to 153,949 took the model from 81.8% to 82.1%. The employer's name took it to 83.8%.
 
 ## Work
 
-| | |
+| Job | What I did |
 |---|---|
 | **U.S. Embassy New Delhi**, business analyst<br>November 2022 to September 2025 | Forecast weekly visa demand in SQL and Python. Replaced a manual complaint log with a Power Apps workflow. |
 | **AIS Info**, software engineer for Capital One<br>November 2021 to November 2022 | Built Java pipelines that combined federal court records into bankruptcy datasets. |
