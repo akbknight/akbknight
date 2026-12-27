@@ -1,7 +1,7 @@
 <a href="https://akbknight.github.io">
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="assets/map-night.png">
-<img src="assets/map-day.png" alt="Akshay Kumar, over a map of the United States with a tower wherever employers file for the most jobs">
+<source media="(prefers-color-scheme: dark)" srcset="assets/top-night.png">
+<img src="assets/top-day.png" alt="Akshay Kumar, over a map of the United States with a tower wherever employers file for the most jobs">
 </picture>
 </a>
 
