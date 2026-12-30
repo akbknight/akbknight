@@ -20,7 +20,7 @@ I drew that map from 307,105 public labor filings. Taller towers mean more filin
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/akbknight/us-retail-sales-forecast"><img src="assets/forecast.png" alt="Line of monthly U.S. retail sales from 2000 to 2026 with a forecast to 2028"></a><br><b><a href="https://github.com/akbknight/us-retail-sales-forecast">us-retail-sales-forecast</a></b><br>Over four separate years my seasonal model was off by 1.52% on average. Last month plus the usual change was off by 1.54%.</td>
-<td width="50%" valign="top"><a href="https://github.com/akbknight/irs990-grant-dashboard"><img src="assets/grants.png" alt="Bars: a foundation's own median grant misses by $72,462 on average, my best model by $72,635, my worst by $102,106"></a><br><b><a href="https://github.com/akbknight/irs990-grant-dashboard">irs990-grant-dashboard</a></b><br>I tried seven models on 93,638 foundation grants. A foundation's own median came closer than all of them.</td>
+<td width="50%" valign="top"><a href="https://github.com/akbknight/foundation-finder"><img src="assets/finder.png" alt="Bars: of 100 charities with a new name, my model finds 64, comparing letters finds 11, the same spelling finds none"></a><br><b><a href="https://github.com/akbknight/foundation-finder">foundation-finder</a></b><br>3 of 4 private foundations around Washington take no applications. A search of the 878 that do, and a model that finds 64 of 100 charities whose name changed.</td>
 </tr>
 </table>
 
@@ -36,7 +36,7 @@ I drew that map from 307,105 public labor filings. Taller towers mean more filin
 
 | Job | What I did |
 |---|---|
-| **U.S. Embassy New Delhi**, business analyst<br>November 2022 to September 2025 | Forecast weekly visa demand in SQL and Python. Replaced a manual complaint log with a Power Apps workflow. |
+| **U.S. Embassy New Delhi**, business analyst<br>November 2022 to September 2025 | Built a seasonal ARIMA model in Python that forecast visa applications by type. After the staffing changes it showed, daily intake rose 25%. Took it to five more posts, and built a Power Apps platform for IT operations. |
 | **AIS Info**, software engineer for Capital One<br>November 2021 to November 2022 | Built Java pipelines that combined federal court records into bankruptcy datasets. |
 | **MS Star Computers**, software application developer<br>July 2018 to November 2021 | Built a learning app in Flutter and SQL for schools that had to teach from home during COVID-19. |
 
