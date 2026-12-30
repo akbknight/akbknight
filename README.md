@@ -26,11 +26,11 @@ I drew that map from 307,105 public labor filings. Taller towers mean more filin
 
 ## Lately
 
+- December 30: [Read what job postings say about visa sponsorship](https://github.com/akbknight/winter-ai-30/tree/main/day08-sponsorship-line). A phrase list and two small models running on a laptop read the sponsorship line in 200 new postings. Qwen did best: 92.5% right, and never wrong when it said no or yes. The phrase list got 90.5%. Of 62,765 postings, 27% say no, and most of those ask for citizenship or a clearance without mentioning a visa.
 - December 29: [Read the pay and the workplace from job postings](https://github.com/akbknight/winter-ai-30/tree/main/day07-posting-parser). Rules and two small models running on a laptop read the base pay from 200 new postings about equally well: 87.0%, 87.5% and 88.0% exactly right. For remote, hybrid or on-site, NVIDIA's Nemotron won, 70.5% against 39.5% for the rules.
 - December 28: [Split a small GPT into 8 experts](https://github.com/akbknight/winter-ai-30/tree/main/day06-mixture-of-experts). Trained on 183,220 H-1B filings, it got 4% better at predicting new ones for the same work. A random table beat the learned router, and counting words still named the occupation best: 68.6% against 66.9%.
 - December 27: [Trained a small GPT from scratch](https://github.com/akbknight/winter-ai-30/tree/main/day05-mini-gpt). It learned from the job descriptions of 751 occupations. Shown a line from a job it had never seen, it picked the right one of ten 62.4% of the time. Matching words got 64.4%, and both together 74.9%.
 - December 27: [Rebuilt the meeting scheduler](https://akbknight.github.io/scheduling-optimizer/). Change the rooms, the order or the clearance rule and the day redraws. It also says why each meeting didn't fit.
-- December 27: [A report that tests its own forecast](https://akbknight.github.io/ai-strategic-briefing/). It turns a CSV into one page. On U.S. retail sales its forecast was off by 1.58%, against 2.16% for the best simple guess.
 
 ## Work
 
