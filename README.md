@@ -26,11 +26,11 @@ I drew that map from 307,105 public labor filings. Taller towers mean more filin
 
 ## Lately
 
+- January 1: [Which skills show up together in job postings](https://github.com/akbknight/winter-ai-30/tree/main/day10-skills-together). In 8,492 U.S. job postings for analyst, analytics and data roles, Excel and SQL are asked for most, and skills come in groups: 81% of the postings that ask for Python also ask for SQL, and 65% of those that ask for Power BI do too.
 - December 31: [Rewrite resume bullets for a job, with a truth check](https://github.com/akbknight/winter-ai-30/tree/main/day09-bullet-truth-check). Asked to match a posting and use its keywords, two small models running on a laptop made something up in 92 of 100 bullet rewrites. Told to use only the bullet's facts, they mostly copied it. A checker caught 86 of the 93 made-up rewrites and never flagged a true one, and leaving the bullet alone did best.
 - December 30: [Read what job postings say about visa sponsorship](https://github.com/akbknight/winter-ai-30/tree/main/day08-sponsorship-line). A phrase list and two small models running on a laptop read the sponsorship line in 200 new postings. Qwen did best: 92.5% right, and never wrong when it said no or yes. The phrase list got 90.5%. Of 62,765 postings, 27% say no, and most of those ask for citizenship or a clearance without mentioning a visa.
 - December 29: [Read the pay and the workplace from job postings](https://github.com/akbknight/winter-ai-30/tree/main/day07-posting-parser). Rules and two small models running on a laptop read the base pay from 200 new postings about equally well: 87.0%, 87.5% and 88.0% exactly right. For remote, hybrid or on-site, NVIDIA's Nemotron won, 70.5% against 39.5% for the rules.
 - December 28: [Split a small GPT into 8 experts](https://github.com/akbknight/winter-ai-30/tree/main/day06-mixture-of-experts). Trained on 183,220 H-1B filings, it got 4% better at predicting new ones for the same work. A random table beat the learned router, and counting words still named the occupation best: 68.6% against 66.9%.
-- December 27: [Trained a small GPT from scratch](https://github.com/akbknight/winter-ai-30/tree/main/day05-mini-gpt). It learned from the job descriptions of 751 occupations. Shown a line from a job it had never seen, it picked the right one of ten 62.4% of the time. Matching words got 64.4%, and both together 74.9%.
 
 ## Work
 
